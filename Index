@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LevelUp | Stop Wishing. Start Winning.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #05021a;
+            overflow-x: hidden;
+        }
+
+        /* Clean Matrix Grid Overlay */
+        .grid-bg {
+            background-image: 
+                linear-gradient(to right, rgba(99, 102, 241, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        /* Smooth Scroll Reveal Core */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform, opacity;
+        }
+
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-1 { transition-delay: 100ms; }
+        .delay-2 { transition-delay: 200ms; }
+        .delay-3 { transition-delay: 300ms; }
+    </style>
+</head>
+<body class="text-gray-200 antialiased grid-bg">
+
+    <div class="absolute top-0 left-1/3 w-[500px] h-[500px] bg-indigo-600/10 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-[120vh] right-1/4 w-[400px] h-[400px] bg-purple-600/10 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 h-24 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 w-full flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-bold text-2xl tracking-tight text-white group">
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 transition-all duration-300 group-hover:from-purple-400 group-hover:to-pink-400">LevelUp</span>
+                <div class="w-2 h-2 rounded-full bg-indigo-400 group-hover:bg-purple-400 transition-colors animate-pulse"></div>
+            </a>
+            
+            <div class="flex items-center gap-6 md:gap-8 text-sm font-medium">
+                <a href="#strategies" class="text-gray-400 hover:text-white transition-colors relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-indigo-400 after:transition-all hover:after:w-full">The Game Plans</a>
+                <a href="#checkout" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-semibold shadow-lg shadow-indigo-500/10 transition-all transform hover:scale-105 active:scale-95">Claim Your Spot</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen pt-36 pb-12 max-w-7xl mx-auto px-6 flex flex-col justify-center relative">
+        <div class="text-center max-w-3xl mx-auto space-y-6">
+            <div class="reveal-element inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold tracking-wide uppercase">
+                <i data-lucide="zap" class="w-3.5 h-3.5 text-indigo-400 animate-bounce"></i> Stop Scrolling. Start Building.
+            </div>
+            <h1 class="reveal-element delay-1 text-5xl md:text-7xl font-bold tracking-tight text-white leading-[1.15]">
+                Most people look.<br>
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Winners execute.</span>
+            </h1>
+            <p class="reveal-element delay-2 text-base md:text-lg text-gray-400 max-w-xl mx-auto font-normal">
+                Look, making money online isn't a secret code. It's just about having a simple, repeatable battle plan. Pick a strategy below, master it, and win.
+            </p>
+            <div class="reveal-element delay-3 pt-4 flex justify-center gap-4">
+                <a href="#strategies" class="px-8 py-4 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 hover:border-white/20 transition-all transform hover:-translate-y-1">
+                    See The Strategies
+                </a>
+            </div>
+        </div>
+
+        <div class="reveal-element delay-3 mt-20 grid grid-cols-2 md:grid-cols-3 gap-4 max-w-4xl mx-auto w-full border-t border-b border-white/5 py-8 text-center bg-white/[0.01] backdrop-blur-sm rounded-2xl px-4">
+            <div>
+                <p class="text-2xl md:text-3xl font-bold text-white bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400">1,420+</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Students Active Today</p>
+            </div>
+            <div>
+                <p class="text-2xl md:text-3xl font-bold text-white bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-400">$2.4M+</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Total Student Profit</p>
+            </div>
+            <div class="col-span-2 md:col-span-1 border-t md:border-t-0 pt-4 md:pt-0 border-white/5">
+                <p class="text-2xl md:text-3xl font-bold text-emerald-400 flex items-center justify-center gap-1">94.2% <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-ping"></span></p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Success Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="strategies" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="reveal-element text-center space-y-4 mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white">Pick Your Fast Lane</h2>
+            <p class="text-gray-400 max-w-md mx-auto">No complicated math or useless theories. Click a card to read the simple game plan.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div onclick="openStrategy('trading')" class="reveal-element delay-1 p-8 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-indigo-500/40 transition-all duration-300 group cursor-pointer relative overflow-hidden hover:-translate-y-1.5 shadow-xl">
+                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-6 group-hover:scale-110 group-hover:bg-indigo-500/20 transition-all">
+                    <i data-lucide="trending-up" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors flex items-center gap-2">
+                    Asymmetric Trading <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-all"></i>
+                </h3>
+                <p class="text-sm text-gray-400 leading-relaxed mb-4">Risk a little bit of money to make a massive amount. Perfect for complete beginners with small starting accounts.</p>
+                <span class="text-xs font-semibold text-indigo-400 group-hover:underline">Click to read blueprint &rarr;</span>
+            </div>
+
+            <div onclick="openStrategy('agency')" class="reveal-element delay-2 p-8 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-purple-500/40 transition-all duration-300 group cursor-pointer relative overflow-hidden hover:-translate-y-1.5 shadow-xl">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 group-hover:bg-purple-500/20 transition-all">
+                    <i data-lucide="cpu" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors flex items-center gap-2">
+                    AI Digital Agency <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-all"></i>
+                </h3>
+                <p class="text-sm text-gray-400 leading-relaxed mb-4">Find business owners who are struggling, let free AI tools fix their problems, and charge them a monthly fee.</p>
+                <span class="text-xs font-semibold text-purple-400 group-hover:underline">Click to read blueprint &rarr;</span>
+            </div>
+
+            <div onclick="openStrategy('arbitrage')" class="reveal-element delay-3 p-8 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-pink-500/40 transition-all duration-300 group cursor-pointer relative overflow-hidden hover:-translate-y-1.5 shadow-xl">
+                <div class="w-12 h-12 rounded-xl bg-pink-500/10 flex items-center justify-center text-pink-400 mb-6 group-hover:scale-110 group-hover:bg-pink-500/20 transition-all">
+                    <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-400 transition-colors flex items-center gap-2">
+                    Digital Flip System <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-all"></i>
+                </h3>
+                <p class="text-sm text-gray-400 leading-relaxed mb-4">Find viral, high-demand products online for dirt cheap and sell them to customers instantly before you even pay for them.</p>
+                <span class="text-xs font-semibold text-pink-400 group-hover:underline">Click to read blueprint &rarr;</span>
+            </div>
+        </div>
+    </section>
+
+    <div id="strategyModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4 opacity-0 transition-opacity duration-300">
+        <div class="bg-[#0b0726] border border-white/10 max-w-xl w-full rounded-2xl p-6 md:p-8 relative transform scale-95 transition-transform duration-300">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            
+            <div id="modalContent" class="space-y-4">
+                </div>
+        </div>
+    </div>
+
+    <section id="checkout" class="py-24 max-w-4xl mx-auto px-6 relative">
+        <div class="absolute inset-0 bg-purple-500/5 rounded-3xl blur-3xl pointer-events-none"></div>
+        
+        <div class="reveal-element bg-white/[0.02] border border-white/10 rounded-3xl p-8 md:p-12 relative backdrop-blur-md shadow-2xl">
+            <div class="text-center max-w-md mx-auto space-y-3 mb-10">
+                <h2 class="text-3xl font-bold text-white">Let's Lock This In</h2>
+                <p class="text-gray-400 text-sm">Fill this out carefully. Once verified, we’ll dispatch your private access link via Discord.</p>
+            </div>
+
+            <form id="portalForm" onsubmit="handleApplication(event)" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Your Name</label>
+                        <input type="text" required class="w-full bg-[#0d092d] border border-white/10 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-purple-500 transition-all placeholder-gray-600 text-sm focus:scale-[1.01]" placeholder="First and last name">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Best Email</label>
+                        <input type="email" required class="w-full bg-[#0d092d] border border-white/10 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-purple-500 transition-all placeholder-gray-600 text-sm focus:scale-[1.01]" placeholder="coach@levelup.com">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Discord Handle</label>
+                        <input type="text" required class="w-full bg-[#0d092d] border border-white/10 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-purple-500 transition-all placeholder-gray-600 text-sm focus:scale-[1.01]" placeholder="username#0000 or username">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Your Choice Game Plan</label>
+                        <select id="strategySelect" class="w-full bg-[#0d092d] border border-white/10 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-purple-500 transition-all text-sm focus:scale-[1.01]">
+                            <option value="trading" class="bg-[#0d092d]">Asymmetric Trading System - $149</option>
+                            <option value="agency" class="bg-[#0d092d]">AI Digital Agency - $149</option>
+                            <option value="arbitrage" class="bg-[#0d092d]">Digital Flip System - $149</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pt-4 border-t border-white/5">
+                    <div class="flex justify-between items-center">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Send Deposit (USDT / ERC-20 Network)</label>
+                        <button type="button" onclick="copyCryptoAddress()" class="text-xs text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition-colors group">
+                            <i data-lucide="copy" class="w-3.5 h-3.5 transition-transform group-hover:scale-110"></i> Copy Address
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-3 bg-[#0d092d] border border-white/10 rounded-xl p-3.5 relative overflow-hidden group transition-all hover:border-indigo-500/40">
+                        <div class="text-indigo-400 bg-indigo-500/10 p-2 rounded-lg">
+                            <i data-lucide="wallet" class="w-5 h-5"></i>
+                        </div>
+                        <span id="cryptoAddress" class="text-xs md:text-sm font-mono text-gray-300 select-all truncate tracking-wide">0x71C7656EC7ab88b098defB751B7401B5f6d8976F</span>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn" class="w-full py-4 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:opacity-95 text-white font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 tracking-wide text-sm uppercase transform hover:scale-[1.01] active:scale-[0.99]">
+                    <span>Submit & Check My Payment</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 py-8 text-center text-xs text-gray-600">
+        &copy; 2026 LevelUp Academy. Let's make it happen. 
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // 1. STRATEGY REVEAL REPOSITORY (Coach-style data)
+        const strategyData = {
+            trading: {
+                title: "Asymmetric Trading Blueprint",
+                icon: "trending-up",
+                color: "text-indigo-400",
+                desc: "Listen, standard trading tells you to risk $100 to make $100. That's a bad deal. In this setup, we find massively mispriced markets where you risk a small $20 bill to potentially clear $400 or more. We show you the exact chart indicators to check so you never go into a trade blind."
+            },
+            agency: {
+                title: "AI Digital Agency Strategy",
+                icon: "cpu",
+                color: "text-purple-400",
+                desc: "Local companies (like plumbers, landscapers, roofers) are terrible at handling internet leads. They miss half their phone calls. We give you a plug-and-play AI chat bot script. You lease it to these businesses for $300/month. The bot answers their customers instantly, you do zero manual work, and you collect recurring checks."
+            },
+            arbitrage: {
+                title: "The Digital Flip System",
+                icon: "shopping-bag",
+                color: "text-pink-400",
+                desc: "No warehouses, no inventory, no guessing games. We teach you how to look up viral, trending products on social media platforms that manufacturers sell for pennies. You create a fast, clean landing page, list it for an elevated price, and only purchase it from the manufacturer after a customer orders from you first."
+            }
+        };
+
+        const modal = document.getElementById('strategyModal');
+        const modalContent = document.getElementById('modalContent');
+
+        function openStrategy(key) {
+            const data = strategyData[key];
+            modalContent.innerHTML = `
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="${data.color} bg-white/5 p-3 rounded-xl">
+                        <i data-lucide="${data.icon}" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white">${data.title}</h3>
+                </div>
+                <p class="text-gray-300 leading-relaxed text-sm md:text-base">${data.desc}</p>
+                <div class="pt-6">
+                    <button onclick="selectAndScroll('${key}')" class="w-full py-3.5 bg-white text-black font-bold rounded-xl transition-all hover:bg-gray-200 text-sm uppercase tracking-wide">
+                        Lock In This Strategy &rarr;
+                    </button>
+                </div>
+            `;
+            
+            // Re-trigger icon generation inside injected modal html
+            lucide.createIcons();
+            
+            // Show Modal with Clean Animation Smoothness
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.firstElementChild.classList.remove('scale-95');
+            }, 10);
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modal.firstElementChild.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+        }
+
+        function selectAndScroll(key) {
+            closeModal();
+            // Match the dropdown selector option to user strategy choice
+            document.getElementById('strategySelect').value = key;
+            // Smoothly auto scroll down to the application form
+            document.getElementById('checkout').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 2. SCROLL REVEAL (Intersection Observer Engine)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.05, rootMargin: "0px 0px -40px 0px" });
+
+        document.querySelectorAll('.reveal-element').forEach((el) => observer.observe(el));
+
+        // 3. SCROLL-DRIVEN NAVBAR COMPRESSION
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.remove('h-24');
+                navbar.classList.add('h-20', 'bg-[#05021a]/90', 'backdrop-blur-md', 'border-b', 'border-white/5');
+            } else {
+                navbar.classList.remove('h-20', 'bg-[#05021a]/90', 'backdrop-blur-md', 'border-b', 'border-white/5');
+                navbar.classList.add('h-24');
+            }
+        });
+
+        // Copy Crypto Function
+        function copyCryptoAddress() {
+            const address = document.getElementById('cryptoAddress').innerText;
+            navigator.clipboard.writeText(address);
+            alert('Address copied to clipboard! Paste it inside your wallet app.');
+        }
+
+        // Checkout Validation Simulation Form
+        function handleApplication(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            
+            btn.disabled = true;
+            btn.className = "w-full py-4 bg-amber-500/20 border border-amber-500/40 text-amber-300 font-bold rounded-xl transition-all flex items-center justify-center gap-2 tracking-wide text-sm uppercase";
+            btn.innerHTML = `<svg class="animate-spin h-5 w-5 text-amber-400" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> <span>Scanning Blockchain Networks...</span>`;
+
+            setTimeout(() => {
+                btn.className = "w-full py-4 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-bold rounded-xl transition-all flex items-center justify-center gap-2 tracking-wide text-sm uppercase shadow-lg shadow-emerald-500/10 animate-bounce";
+                btn.innerHTML = `<svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> <span>Purchase Approved. Success!</span>`;
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
